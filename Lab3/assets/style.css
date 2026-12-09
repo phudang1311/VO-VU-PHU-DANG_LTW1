@@ -1,0 +1,36 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    background: #f4f7fb;
+    color: #212529;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.site-header { background: linear-gradient(135deg, #0d6efd, #052c65); }
+.logo {
+    display: inline-block; width: 44px; height: 44px; line-height: 44px;
+    margin-right: 10px; border-radius: 50%; text-align: center;
+    background: #ffc107; color: #052c65; font-weight: bold; font-size: 22px;
+}
+.site-name { font-size: 26px; font-weight: 700; letter-spacing: 2px; vertical-align: middle; }
+
+.main-nav { background: #052c65; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
+.main-nav .nav-link { padding: 12px 18px; transition: .3s; }
+.main-nav .nav-link:hover { background: rgba(255,255,255,.15); color: #ffc107; }
+
+.hero {
+    background: #fff; padding: 40px 20px; border-radius: 12px;
+    border-top: 5px solid #0d6efd; box-shadow: 0 4px 14px rgba(0,0,0,.08);
+}
+.hero h2 { color: #0d6efd; font-weight: 700; margin-bottom: 15px; }
+
+.stable1, .stable2 {
+    background: #fff; padding: 10px 24px 20px; border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.08);
+}
+.stable1 h3, .stable2 h3 { color: #0d6efd; font-weight: 700; }
+.stable1 tbody tr:hover > *, .stable2 tbody tr:hover > * {
+    background: #052c65 !important; color: #fff !important;
+}
+
+.site-footer a { transition: .3s; }
+.site-footer a:hover { color: #ffc107 !important; padding-left: 4px; }
